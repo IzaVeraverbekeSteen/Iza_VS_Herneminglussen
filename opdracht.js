@@ -99,9 +99,14 @@ for (i = 0; i <= 10; i++) {
 
 
 
-// OEF 8  HELP
+ //OEF 8
 
 //speciaalGetal = 7
+//som = i * speciaalGetal
+//for (let i = 1; i < som.length; i++) {
+//console.log(i+" x " + speciaalGetal + " = " + som );
+
+//}
 
 
 
@@ -118,3 +123,18 @@ for (i = 0; i <= 20; i++) {
 
 // OEF 10
 
+//for (i = 0; i <= 50; i++) {
+  //  if (condition) {
+        
+ //   }
+//}
+
+
+// OEF 11
+
+let spaargeld = 0
+let extraGeld = 15
+let weken = 0
+
+for (index = 0; index < array.length; index++) {
+}
