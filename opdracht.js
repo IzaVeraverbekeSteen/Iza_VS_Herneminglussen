@@ -101,7 +101,7 @@ for (i = 0; i <= 10; i++) {
 
  //OEF 8
 
-//speciaalGetal = 7
+ //let speciaalGetal = 7
 //som = i * speciaalGetal
 //for (let i = 1; i < som.length; i++) {
 //console.log(i+" x " + speciaalGetal + " = " + som );
@@ -132,9 +132,13 @@ for (i = 0; i <= 20; i++) {
 
 // OEF 11
 
-let spaargeld = 0
-let extraGeld = 15
-let weken = 0
+//let spaargeld = 0
+//let extraGeld = 15
+//let weken = 0
+    
+//while (extraGeld* weken)
 
-for (index = 0; index < array.length; index++) {
-}
+
+// OEF 12
+
+
