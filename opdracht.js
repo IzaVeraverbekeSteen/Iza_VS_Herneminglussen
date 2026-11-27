@@ -35,7 +35,7 @@ else {
 
 let cijfer = 7
 // PROCENT WERKT NIET?
-if (cijfer === 2) {
+if (cijfer = 2) {
     console.log(cijfer + "is even");
     
 }
