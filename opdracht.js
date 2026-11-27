@@ -33,9 +33,8 @@ else {
 
 // OEF 3
 
-let cijfer = 7
-// PROCENT WERKT NIET?
-if (cijfer = 2) {
+let cijfer = 6
+if (cijfer %2  === 0) {
     console.log(cijfer + "is even");
     
 }
@@ -49,7 +48,14 @@ else {
 // OEF 4
 let bedrag = 70
 
-// VINDT HET NIET?
+do(bedrag %10 ===0)
+while (bedrag>50) {
+    console.log(bedrag);
+    
+}
+
+
+
 // OEF 5
 
 let score = 12
