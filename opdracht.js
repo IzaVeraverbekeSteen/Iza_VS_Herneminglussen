@@ -45,7 +45,7 @@ else {
 }
 
 
-// OEF 4
+// OEF 4  HELP
 //let bedrag = 70
 
 //do(bedrag %10 ===0)
@@ -90,16 +90,31 @@ for (i = 0; i <= 10; i++) {
 }
 
 
-// OEF 7
+// OEF 7  HELP
 
-for (i = 0; i <= 10; i++) --afteller;{
-   console.log(i);}
-   console.log("Lancering!");
+//for (i = 0; i <= 10; i++) --afteller;{
+  // console.log(i);}
+  // console.log("Lancering!");
    
 
 
 
-// OEF 8
+// OEF 8  HELP
 
-speciaalGetal = 7
+//speciaalGetal = 7
+
+
+
+
+// OEF 9
+
+for (i = 0; i <= 20; i++) {
+    if (i %2 === 0) {
+        console.log(i);
+        
+    }
+}
+
+
+// OEF 10
 
