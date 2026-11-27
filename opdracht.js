@@ -46,13 +46,12 @@ else {
 
 
 // OEF 4
-let bedrag = 70
+//let bedrag = 70
 
-do(bedrag %10 ===0)
-while (bedrag>50) {
-    console.log(bedrag);
-    
-}
+//do(bedrag %10 ===0)
+//while (bedrag>50) {
+ //   console.log(bedrag);  
+//}
 
 
 
@@ -84,4 +83,23 @@ else {
 
 
 // OEF 6
+
+for (i = 0; i <= 10; i++) {
+   console.log(i);
+   
+}
+
+
+// OEF 7
+
+for (i = 0; i <= 10; i++) --afteller;{
+   console.log(i);}
+   console.log("Lancering!");
+   
+
+
+
+// OEF 8
+
+speciaalGetal = 7
 
