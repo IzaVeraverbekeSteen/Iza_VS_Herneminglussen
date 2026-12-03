@@ -1,144 +1,102 @@
-// OEF 1
+// Je ken de uiterste basis - van zodra het iets moeilijker wordt slaag je er niet in om
+// de opgave tot een goed resultaat te brengen of haak je af.
 
-let leeftijd = 15
+// OEF 1 ok
+
+let leeftijd = 15;
 
 if (leeftijd >= 18) {
-    console.log("Toegang toegestaan");
-}
-else {
-    console.log("Toegang geweigerd");
-    
+  console.log("Toegang toegestaan");
+} else {
+  console.log("Toegang geweigerd");
 }
 
+// OEF 2 ok
 
-// OEF 2
-
-let getal = 6
+let getal = 6;
 
 if (getal > 0) {
-    console.log("Postief " + getal);
-    
+  console.log("Postief " + getal);
+} else if (getal < 0) {
+  console.log("Negatief " + getal);
+} else {
+  console.log("Het is exact 0" + getal);
 }
 
-else if (getal < 0) {
-    console.log("Negatief " + getal);
-    
+// OEF 3 ok
+
+let cijfer = 6;
+if (cijfer % 2 === 0) {
+  console.log(cijfer + "is even");
+} else {
+  console.log(cijfer + "is oneven");
 }
 
-else {
-    console.log("Het is exact 0" + getal);
-    
-}
-
-
-// OEF 3
-
-let cijfer = 6
-if (cijfer %2  === 0) {
-    console.log(cijfer + "is even");
-    
-}
-
-else {
-    console.log(cijfer + "is oneven");
-    
-}
-
-
-// OEF 4  HELP
+// OEF 4  HELP  niet ok
 //let bedrag = 70
 
 //do(bedrag %10 ===0)
 //while (bedrag>50) {
- //   console.log(bedrag);  
+//   console.log(bedrag);
 //}
 
+// OEF 5 ok
 
-
-// OEF 5
-
-let score = 12
-
+let score = 12;
 
 if (score < 10) {
-    console.log("Onvoldoende");
-    
+  console.log("Onvoldoende");
+} else if (score >= 18) {
+  console.log("Grote onderscheiding");
+} else if (score <= 13) {
+  console.log("Voldoende");
+} else {
+  console.log("Onderscheiding");
 }
 
-else if (score >= 18) {
-    console.log("Grote onderscheiding");
-    
-}
-
-
-else if (score <= 13) {
-    console.log("Voldoende");
-    
-}
-
-else {
-    console.log("Onderscheiding");
-    
-}
-
-
-// OEF 6
+// OEF 6 ok
 
 for (i = 0; i <= 10; i++) {
-   console.log(i);
-   
+  console.log(i);
 }
 
-
-// OEF 7  HELP
+// OEF 7  HELP niet ok
 
 //for (i = 0; i <= 10; i++) --afteller;{
-  // console.log(i);}
-  // console.log("Lancering!");
-   
+// console.log(i);}
+// console.log("Lancering!");
 
+//OEF 8 je hebt hier geen array - toch gebruik je het als een array
 
-
- //OEF 8
-
- //let speciaalGetal = 7
+//let speciaalGetal = 7
 //som = i * speciaalGetal
 //for (let i = 1; i < som.length; i++) {
 //console.log(i+" x " + speciaalGetal + " = " + som );
 
 //}
 
-
-
-
-// OEF 9
+// OEF 9 ok
 
 for (i = 0; i <= 20; i++) {
-    if (i %2 === 0) {
-        console.log(i);
-        
-    }
+  if (i % 2 === 0) {
+    console.log(i);
+  }
 }
 
-
-// OEF 10
+// OEF 10 niet ok
 
 //for (i = 0; i <= 50; i++) {
-  //  if (condition) {
-        
- //   }
+//  if (condition) {
+
+//   }
 //}
 
-
-// OEF 11
+// OEF 11 niet ok
 
 //let spaargeld = 0
 //let extraGeld = 15
 //let weken = 0
-    
+
 //while (extraGeld* weken)
 
-
 // OEF 12
-
-
