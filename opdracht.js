@@ -33,12 +33,17 @@ if (cijfer % 2 === 0) {
 }
 
 // OEF 4  HELP  niet ok
-//let bedrag = 70
+let bedrag = 60
+let korting = 0
+let eindprijs = bedrag
 
-//do(bedrag %10 ===0)
-//while (bedrag>50) {
-//   console.log(bedrag);
-//}
+if (bedrag > 50) {
+  korting = bedrag * 0.10;
+  eindprijs = bedrag - korting;
+}
+
+console.log("Eindprijs is "+ eindprijs);
+
 
 // OEF 5 ok
 
@@ -60,11 +65,15 @@ for (i = 0; i <= 10; i++) {
   console.log(i);
 }
 
-// OEF 7  HELP niet ok
+// OEF 7  ok
 
-//for (i = 0; i <= 10; i++) --afteller;{
-// console.log(i);}
-// console.log("Lancering!");
+let afteller = 10
+
+while (afteller >0) {
+  console.log("Nog " + afteller + " seconden...");afteller--
+  
+}
+console.log("Start!");
 
 //OEF 8 je hebt hier geen array - toch gebruik je het als een array
 
